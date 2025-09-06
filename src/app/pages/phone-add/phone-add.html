@@ -1,0 +1,53 @@
+<div class="container mt-5">
+  <h2>Ajouter un nouveau smartphone</h2>
+  <form (ngSubmit)="onSubmit()" class="row g-3">
+    <div class="col-md-6">
+      <label>Nom</label>
+      <input class="form-control" [(ngModel)]="phone.nom" name="nom" required>
+    </div>
+
+    <div class="col-md-6">
+      <label>Marque</label>
+      <input class="form-control" [(ngModel)]="phone.marque" name="marque" required>
+    </div>
+
+    <div class="col-12">
+      <label>Description</label>
+      <textarea class="form-control" [(ngModel)]="phone.description" name="description" required></textarea>
+    </div>
+
+    <div class="col-md-4">
+      <label>Prix (FCFA)</label>
+      <input type="number" class="form-control" [(ngModel)]="phone.prix" name="prix" required>
+    </div>
+
+    <div class="col-md-4">
+      <label>RAM</label>
+      <input class="form-control" [(ngModel)]="phone.ram" name="ram" required>
+    </div>
+
+    <div class="col-md-4">
+      <label>ROM</label>
+      <input class="form-control" [(ngModel)]="phone.rom" name="rom" required>
+    </div>
+
+    <div class="col-md-6">
+      <label>Taille écran</label>
+      <input class="form-control" [(ngModel)]="phone.ecran" name="ecran" required>
+    </div>
+
+    <div class="col-md-6">
+      <label>Couleurs (séparées par une virgule)</label>
+      <input class="form-control" [(ngModel)]="couleursText" name="couleurs" required>
+    </div>
+
+    <div class="col-12">
+      <label>URL de la photo</label>
+      <input class="form-control" [(ngModel)]="phone.photo" name="photo" required>
+    </div>
+
+    <div class="col-12">
+      <button type="submit" class="btn btn-success">Ajouter</button>
+    </div>
+  </form>
+</div>

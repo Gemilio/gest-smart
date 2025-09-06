@@ -1,0 +1,126 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "junior@gmail.com",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "dilan@gmail.com",
+      "password": "123",
+      "role": "user"
+    }
+  ],
+  "phones": [
+    {
+      "id": "1",
+      "nom": "OnePlus 11",
+      "marque": "OnePlus",
+      "description": "Rapidité et fluidité avec une charge ultra-rapide.",
+      "prix": 450000,
+      "photo": "https://fdn2.gsmarena.com/vv/pics/oneplus/oneplus-11-1.jpg",
+      "ram": "8 Go",
+      "rom": "128 Go",
+      "ecran": "6.7 pouces AMOLED",
+      "couleurs": [
+        "Vert",
+        "Noir"
+      ]
+    },
+    {
+      "id": "2",
+      "nom": "iPhone 15 Pro",
+      "marque": "Apple",
+      "description": "Châssis titane, puce A17 Pro et caméra surpuissante.",
+      "prix": 1080000,
+      "photo": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15-pro-max.png",
+      "ram": "8 Go",
+      "rom": "256 Go",
+      "ecran": "6.1 pouces OLED",
+      "couleurs": [
+        "Titane",
+        "Bleu",
+        "Noir"
+      ]
+    },
+    {
+      "id": "3",
+      "nom": "Infinix Note 30 Pro",
+      "marque": "Infinix",
+      "description": "Charge rapide 68W, écran AMOLED et haut-parleurs stéréo.",
+      "prix": 135000,
+      "photo": "https://tse2.mm.bing.net/th/id/OIP.W7UzpNIo7MFOEk53UpCAAAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "ram": "8 Go",
+      "rom": "256 Go",
+      "ecran": "6.67 pouces AMOLED",
+      "couleurs": [
+        "Gris",
+        "Or"
+      ]
+    },
+    {
+      "id": "4",
+      "nom": "Redmi Note 13",
+      "marque": "Xiaomi",
+      "description": "Un écran fluide 120 Hz et un bon rapport qualité/prix.",
+      "prix": 160000,
+      "photo": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-13-1.jpg",
+      "ram": "6 Go",
+      "rom": "128 Go",
+      "ecran": "6.6 pouces AMOLED",
+      "couleurs": [
+        "Bleu",
+        "Blanc",
+        "Noir"
+      ]
+    },
+    {
+      "id": "5",
+      "nom": "Tecno Camon 20",
+      "marque": "Tecno",
+      "description": "Super design avec des performances équilibrées.",
+      "prix": 110000,
+      "photo": "https://tse4.mm.bing.net/th/id/OIP.tkNJ4lXV3idsCwxN5hsSoQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "ram": "8 Go",
+      "rom": "256 Go",
+      "ecran": "6.67 pouces AMOLED",
+      "couleurs": [
+        "Bleu",
+        "Noir",
+        "Rouge"
+      ]
+    },
+    {
+      "id": "6",
+      "nom": "Realme 11x 5G",
+      "marque": "Realme",
+      "description": "5G abordable avec un bon écran et une belle autonomie.",
+      "prix": 125000,
+      "photo": "https://fdn2.gsmarena.com/vv/pics/realme/realme-11x-5g-1.jpg",
+      "ram": "6 Go",
+      "rom": "128 Go",
+      "ecran": "6.72 pouces LCD",
+      "couleurs": [
+        "Noir",
+        "Violet"
+      ]
+    },
+    {
+      "id": "ea1a",
+      "nom": "POP2",
+      "marque": "TECNO",
+      "description": "SDKJDXJVDFKV",
+      "prix": 250000,
+      "photo": "https://fdn2.gsmarena.com/vv/pics/oneplus/oneplus-11-1.jpg",
+      "ram": "8 Go",
+      "rom": "128 Go",
+      "ecran": "6.7 pouces AMOLED",
+      "couleurs": [
+        "Vert",
+        "Noir"
+      ]
+    }
+  ]
+}

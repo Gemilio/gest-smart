@@ -1,0 +1,22 @@
+<div class="container d-flex justify-content-center align-items-center vh-100">
+  <div class="card shadow-lg p-4" style="max-width: 420px; width: 100%">
+    <h2 class="text-center mb-3">🔐 Connexion</h2>
+    <p class="text-center text-muted mb-4">Accède à ton espace personnel</p>
+
+    <div *ngIf="error" class="alert alert-danger text-center">{{ error }}</div>
+
+    <form (ngSubmit)="onSubmit()">
+      <div class="mb-3">
+        <label>Email</label>
+        <input type="email" class="form-control" [(ngModel)]="email" name="email" required />
+      </div>
+
+      <div class="mb-3">
+        <label>Mot de passe</label>
+        <input type="password" class="form-control" [(ngModel)]="password" name="password" required />
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">Se connecter</button>
+    </form>
+  </div>
+</div>

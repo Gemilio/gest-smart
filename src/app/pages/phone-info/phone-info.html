@@ -1,0 +1,31 @@
+<div *ngIf="!phone" class="d-flex justify-content-center align-items-center vh-100">
+  <p>Chargement...</p>
+</div>
+
+<div *ngIf="phone" class="container py-5">
+  <div class="card shadow-lg border-0 rounded-2xl overflow-hidden d-flex flex-column flex-lg-row">
+    <div class="p-4 d-flex justify-content-center align-items-center bg-light">
+      <img [src]="phone.photo" [alt]="phone.nom" class="img-fluid rounded" style="width:200px;height:250px;object-fit:cover" />
+    </div>
+
+    <div class="p-4 flex-grow-1">
+      <h2>{{ phone.nom }}</h2>
+      <p class="text-muted">Marque : {{ phone.marque }}</p>
+      <p>{{ phone.description }}</p>
+      <h3 class="text-success">{{ phone.prix }} FCFA</h3>
+
+      <div class="row mb-3">
+        <div class="col bg-light p-2 rounded border">Écran: {{ phone.ecran }}</div>
+        <div class="col bg-light p-2 rounded border">RAM: {{ phone.ram }}</div>
+        <div class="col bg-light p-2 rounded border">ROM: {{ phone.rom }}</div>
+      </div>
+
+      <div>
+        <p>Couleurs disponibles :</p>
+        <span *ngFor="let c of phone.couleurs" class="badge bg-white text-dark me-1 mb-1 border">{{ c }}</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
